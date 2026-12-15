@@ -253,13 +253,13 @@ a::selection
             border-radius: 12px;
             object-fit: cover;
         }
-
         .gro {
             display: flex;
             gap: 18px;
             overflow-y: auto;
             padding-bottom: 15px;
         }
+        
 
          .goo {
             display: flex;
@@ -497,5 +497,26 @@ nav {
     justify-content: center;
     gap: 5vw;
 }
+@media(max-width:768px){
+    .thing{
+        height:auto;
+        min-height:100vh;
+    }
+    .im1{
+        flex-direction: column;
+    }
+    .imo{
+        width:45%;
+        position:static;
+    }
+    .intro h2,
+    .intro h3{
+        position: static;
+        margin-top:20px;
+    }
+    section{
+        margin-bottom:60px;
+    }
 
+}
 
