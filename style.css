@@ -497,6 +497,7 @@ nav {
     justify-content: center;
     gap: 5vw;
 }
+
 @media(max-width:768px){
     .thing{
         height:auto;
@@ -519,4 +520,46 @@ nav {
     }
 
 }
+.gallery{
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(3,400px);
+    padding: 10px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border: 2px solid hsl(56, 91%, 70%);
+    border-radius: 20px;
+    background-color:hsl(56, 91%, 70%) ;
+    overflow: hidden;
+    max-width: 1400px;
+    margin:0 auto;
+justify-content: center;
+}
 
+
+.gallery{
+    img
+    {
+    
+    border-radius:12px;
+    width:100%;
+    max-width :400px;
+    object-fit: cover;
+    height:auto;
+    transition: tranform 0,3s,filter 0.3 ease-in-out;
+    transition-duration: 0.5s;
+    
+    }
+}
+.gallery img:hover{
+    
+    transform: scale(1.05);
+
+}
+#heading{
+    padding-bottom: 50px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+}
